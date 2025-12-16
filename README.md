@@ -11,7 +11,14 @@ A cross-platform desktop application for real-time voice transcription using Tau
 - 🖥️ Cross-platform (Windows, macOS, Linux)
 - 🎨 Clean, intuitive UI
 
-## Architecture
+## Architectural Decisions
+
+- **Tauri for Desktop**: Chosen for its small bundle size, better performance, and native OS    integration compared to Electron.
+- **Rust Backend**: Used for secure handling of API keys and system-level operations.
+- **Web Audio API**: Enables low-latency microphone access and real-time audio capture.
+- **Deepgram Streaming API**: Selected for accurate, low-latency real-time speech-to-text via WebSockets.
+- **Modular Frontend Design**: Audio capture, transcription, and UI logic are separated for maintainability and scalability.
+
 
 ### Frontend (Vanilla JavaScript + Vite)
 - `main.js` - Application orchestration and UI management
