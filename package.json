@@ -1,0 +1,25 @@
+{
+  "name": "voice-to-text-app",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "tauri": "tauri",
+    "tauri:dev": "tauri dev",
+    "tauri:build": "tauri build"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "description": "",
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.9.6",
+    "vite": "^7.2.7"
+  },
+  "dependencies": {
+    "@deepgram/sdk": "^4.11.2",
+    "@tauri-apps/api": "^2.9.1"
+  }
+}

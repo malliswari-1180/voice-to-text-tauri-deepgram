@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Voice to Text App</title>
+    <link rel="stylesheet" href="./src/styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎤 Voice to Text</h1>
+            <p class="subtitle">Press and hold Space to record</p>
+        </header>
+
+        <main>
+            <div class="status-bar">
+                <div class="status-indicator" id="status">
+                    <span class="status-dot"></span>
+                    <span id="statusText">Ready</span>
+                </div>
+                <button id="settingsBtn" class="settings-btn">⚙️</button>
+            </div>
+
+            <div class="transcription-container">
+                <div class="transcription-box" id="transcription">
+                    <p class="placeholder">Your transcribed text will appear here...</p>
+                </div>
+            </div>
+
+            <div class="controls">
+                <button id="recordBtn" class="record-btn">
+                    <span class="record-icon">🎤</span>
+                    <span class="record-text">Hold Space to Record</span>
+                </button>
+                <div class="button-group">
+                    <button id="copyBtn" class="action-btn" disabled>📋 Copy</button>
+                    <button id="clearBtn" class="action-btn">🗑️ Clear</button>
+                </div>
+            </div>
+
+            <div class="settings-panel" id="settingsPanel" style="display: none;">
+                <h3>Settings</h3>
+                <div class="setting-group">
+                    <label for="apiKey">Deepgram API Key:</label>
+                    <input type="password" id="apiKey" placeholder="Enter your API key">
+                    <button id="saveApiKey" class="save-btn">Save</button>
+                </div>
+                <p class="help-text">Get your API key from <a href="https://console.deepgram.com" target="_blank">Deepgram Console</a></p>
+            </div>
+        </main>
+
+        <footer>
+            <p>Made with Tauri + Deepgram</p>
+        </footer>
+    </div>
+
+    <script type="module" src="./src/main.js"></script>
+</body>
+</html>
